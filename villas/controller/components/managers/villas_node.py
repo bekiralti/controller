@@ -23,7 +23,7 @@ class VILLASnodeManager(Manager):
 
         self.node = Node(**args)
 
-        self._status = self.node.status
+        self._status = {}
 
         args['uuid'] = self._status.get('uuid')
 
